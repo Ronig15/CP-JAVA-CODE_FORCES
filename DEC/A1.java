@@ -1,4 +1,5 @@
 //=============================== CODE FORCES - 1A ===============================//
+//Approach - Celling Function
 package DEC;
 import java.util.Scanner;
 
