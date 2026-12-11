@@ -12,6 +12,7 @@ public class A59_Word {
                 countUp++;
             }
         }
+
         if(countUp > s.length() / 2) {
             System.out.println(s.toUpperCase());
         } else {
