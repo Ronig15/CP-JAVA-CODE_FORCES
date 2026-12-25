@@ -13,6 +13,6 @@ public class A9_Die_Roll {
         System.out.println((a / g) + "/" + (b / g));
     }
     static int gcd(int a, int b) {
-        return b == 0 ? a : gcd(b, a % b);
+        return b == 0 ? a:gcd(b, a % b);
     }
 }
