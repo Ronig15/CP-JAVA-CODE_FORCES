@@ -17,7 +17,6 @@ public class Contest_A_Deletion_Game {
             for(int num : arr){
                 list.add(num);
             }
-
             int count = 0;
             for(int i = 0;i<n;i++){
                 for(int j = i;j<n;j++){
